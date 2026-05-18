@@ -2,15 +2,12 @@
 <html>
 <body>
 <!--
-Lab 9: Discount Calculator
-Objective: Apply conditional logic.
-
+Lab 10: Simple Login System
+Objective: Combine conditions.
+    
 Instructions:
-1. Input purchase amount.
-2. Apply:
-    o ≥1000 → 20% discount
-    o ≥500 → 10% discount
-    o Below → no discount
+1. Username: admin
+2. Password: 1234
 -->   
 
 <form method="post">
