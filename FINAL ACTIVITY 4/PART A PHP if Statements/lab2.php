@@ -25,10 +25,8 @@ $num = $_POST["num"];
 
 if($num > 0) {
  echo "Positive number";
-} elseif ($num <0) {
- echo "Negative number";
 } else {
-    echo "Zero is neither positive nor negative";
+ echo "Negative number";
 }
 }
 ?>
